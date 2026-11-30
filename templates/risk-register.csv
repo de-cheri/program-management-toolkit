@@ -1,0 +1,4 @@
+Risk ID,Risk,Category,Probability (1-5),Impact (1-5),Score,Owner,Response,Mitigation,Trigger,Status
+RK1,Key resource leaves mid program,People,2,4,8,Program Manager,Mitigate,Cross train backup; document runbooks,Resignation notice,Open
+RK2,Data migration errors in cutover,Technical,3,5,15,Data Lead,Mitigate,Two dry runs with reconciliation reports,Reconciliation variance above 1%,Open
+RK3,Regulatory change alters requirements,Compliance,2,3,6,Compliance Partner,Accept,Monitor bulletins monthly,New guidance published,Monitoring

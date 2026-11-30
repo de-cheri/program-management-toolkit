@@ -1,0 +1,5 @@
+ID,Type,Description,Owner,Raised,Due,Priority,Status,Next Action
+R1,Risk,Vendor API changes may delay integration testing,Integration Lead,2026-01-05,2026-02-01,High,Open,Request change freeze window from vendor
+A1,Assumption,Business testers available two days per sprint,Program Manager,2026-01-05,,Medium,Validated,Confirm in sprint planning
+I1,Issue,Test environment unavailable for three days,Platform Owner,2026-01-12,2026-01-15,High,Closed,Restored; added monitoring
+D1,Dependency,Identity team must provision SSO before UAT,Identity Team Lead,2026-01-08,2026-01-29,High,In Progress,Weekly check in at ART Sync
